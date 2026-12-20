@@ -1,0 +1,66 @@
+@startuml
+
+title Обработка запросов и оценка качества RAG
+
+actor "Пользователь Telegram" as User
+participant "Telegram-бот" as Bot
+participant "Скрипт оценки\nevaluate.py" as Eval
+participant "RAG-пайплайн" as RAG
+participant "Yandex Embeddings" as Embeddings
+database "FAISS" as FAISS
+participant "Фильтрация чанков" as Security
+participant "YandexGPT" as LLM
+database "logs.jsonl" as Logs
+database "evaluation.jsonl" as Results
+participant "golden_questions.txt" as Golden
+
+alt Обычный запрос
+    User -> Bot : Вопрос
+    Bot -> RAG : ask(question)
+else Автоматическое тестирование
+    Eval -> Golden : Чтение золотого набора
+    Eval -> RAG : ask(question)
+end
+
+RAG -> RAG : Проверка версии индекса
+
+alt Ошибка загрузки индекса
+    RAG -> Logs : Запись ошибки
+    RAG --> Bot : Ошибка обработки
+    RAG --> Eval : Ошибка тестирования
+else Индекс доступен
+
+    RAG -> Embeddings : Векторизация вопроса
+    Embeddings --> RAG : Вектор запроса
+
+    RAG -> FAISS : Поиск TOP-3 чанков
+    FAISS --> RAG : Найденные чанки
+
+    RAG -> Security : Проверка чанков
+    Security --> RAG : Безопасные чанки
+
+    alt Нет подходящих чанков после фильтрации
+        RAG -> RAG : Ответ "Я не знаю"
+    else Чанки найдены
+        RAG -> LLM : Вопрос, контекст, системный промпт
+
+        alt Ошибка генерации
+            LLM --> RAG : Ошибка
+        else Генерация выполнена
+            LLM --> RAG : Ответ или отказ
+        end
+    end
+
+    RAG -> Logs : Запрос, ответ, источники,\nдлина, статус, ошибка
+
+    alt Запрос пользователя
+        RAG --> Bot : Результат
+        Bot --> User : Ответ
+    else Автоматическое тестирование
+        RAG --> Eval : Результат
+        Eval -> Eval : Проверка ключевых слов,\nполноты и ожидаемого статуса
+        Eval -> Results : Сохранение оценки
+    end
+end
+
+@enduml

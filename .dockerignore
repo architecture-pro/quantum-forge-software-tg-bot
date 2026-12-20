@@ -1,0 +1,10 @@
+.venv/
+.git/
+.env
+**/__pycache__/
+**/*.pyc
+**/.DS_Store
+rag/source_data/
+rag/removed_docs/
+rag/logs/
+screenshots/
