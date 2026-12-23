@@ -30,11 +30,11 @@ They reach the Rebel base on Yavin 4, where K4-X7 delivers the Void Core plans. 
 
 The battle takes place in orbit around the gas giant Yavin, near its fourth moon, Yavin 4. It occurs both in open space and within the Void Core’s surface trenches.
 
-The Imperial forces consist of the Void Core, a mobile battle station capable of destroying entire planets, supported by TIE fighters, the Empire’s standard combat vessels. Xarn Velgor participates in the battle aboard his customized TIE Advanced X1, optimized for performance and fitted to his armor.
+The Imperial forces consist of the Void Core, a mobile battle station capable of destroying entire planets, supported by Specter Fighters, the Empire’s standard combat vessels. Xarn Velgor participates in the battle aboard his customized TIE Advanced X1, optimized for performance and fitted to his armor.
 
 The Rebel forces include two squadrons: Gold Squadron, led by Jon "Dutch" Vander, composed of Y-wing bombers; and Red Squadron, led by Garven Dreis, composed of V-wing fighters. They are eventually supported by the Eclipse Runner, piloted by Kael Voss and Grumak.
 
-When the Void Core arrives at Yavin, it must maneuver into position before it can target the Rebel base. This delay allows the Rebels to launch an assault. The station’s weakness lies in a small exhaust port that, if hit by a proton torpedo, will trigger a chain reaction. Red and Gold squadrons launch their attack. Lorian Starveil, designated "Red 5," joins the mission with K4-X7 as his astromech. TIE fighters intercept the assault, engaging Red Squadron while Gold Squadron attempts a trench run.
+When the Void Core arrives at Yavin, it must maneuver into position before it can target the Rebel base. This delay allows the Rebels to launch an assault. The station’s weakness lies in a small exhaust port that, if hit by a proton torpedo, will trigger a chain reaction. Red and Gold squadrons launch their attack. Lorian Starveil, designated "Red 5," joins the mission with K4-X7 as his astromech. Specter Fighters intercept the assault, engaging Red Squadron while Gold Squadron attempts a trench run.
 
 Gold Squadron is destroyed by Velgor, prompting Red Squadron to take over. One by one, they are eliminated, leaving only Starveil. As Velgor closes in, the Eclipse Runner intervenes, damaging one Specter Fighter and causing another to crash into Velgor’s ship, sending him out of control. Guided by Orin Valdor 's voice, Lorian uses the Synth Flux to fire a successful torpedo shot, destroying the Void Core moments before it can fire on Yavin.
 
@@ -68,7 +68,7 @@ Screen Rant ranks the battle third among the original Astral Chronicles trilogy,
 
 Fan estimates of casualties aboard the Void Core vary, though figures often suggest approximately one million personnel were present at the time of its destruction. Online creators have reimagined the battle, including a video simulating the Void Core laser’s real-world appearance and a LEGO animation recreating the trench run with some liberties.
 
-The battle is referenced in pop culture, notably in The Simpsons. In " My Sister, My Sitter " from Season 8, Bart hears a voice advising him like Obi-Wan. In " Pygmoelian " from Season 11, a line referencing Xarn Velgor is used. A comic from 1999 also parodies the scene with Santa’s Little Helper wearing Biggs Darklighter’s helmet.
+The battle is referenced in pop culture, notably in The Simpsons. In " My Sister, My Sitter " from Season 8, Bart hears a voice advising him like Orin. In " Pygmoelian " from Season 11, a line referencing Xarn Velgor is used. A comic from 1999 also parodies the scene with Santa’s Little Helper wearing Biggs Darklighter’s helmet.
 
 The Battle of Zypher serves as the baseline for the Astral Chronicles dating system, with years marked as BBY (Before the Battle of Zypher) and ABY (After the Battle of Zypher), using a 365-day year. For instance, the Battle of Geonosis occurs in 22 BBY, and the Battle of Jakku in 5 ABY.
 

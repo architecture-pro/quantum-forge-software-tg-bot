@@ -44,3 +44,11 @@
 2026-12-18 12:01:55,046 | INFO | Added chunks: 64
 2026-12-18 12:01:55,046 | INFO | Index size: 921 vectors
 2026-12-18 12:01:55,046 | INFO | Index update completed | errors=0
+2026-12-23 11:45:40,483 | INFO | Index update started
+2026-12-23 11:45:40,485 | INFO | Files: added=0, modified=30, deleted=0
+2026-12-23 11:45:40,486 | INFO | Loading faiss.
+2026-12-23 11:45:40,527 | INFO | Successfully loaded faiss.
+2026-12-23 11:48:47,112 | INFO | Removed chunks: 895
+2026-12-23 11:48:47,112 | INFO | Added chunks: 893
+2026-12-23 11:48:47,112 | INFO | Index size: 919 vectors
+2026-12-23 11:48:47,113 | INFO | Index update completed | errors=0

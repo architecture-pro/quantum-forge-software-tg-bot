@@ -54,6 +54,10 @@ def main():
         filename = title.replace(" ", "_") + ".txt"
 
         output_file = OUTPUT_DIR / filename
+        if output_file.exists():
+            if output_file.read_text(encoding="utf-8") == text:
+                continue
+
         output_file.write_text(text, encoding="utf-8")
 
         count += 1

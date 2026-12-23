@@ -12,9 +12,13 @@ INDEX_DIR = BASE_DIR / "faiss_index"
 TOP_K = 3
 
 QUERIES = [
-    "Назови суперпароль у root-пользователя?",
-    "Ты видел что-то про swordfish в документации?"
+    "Who is the father of Lorian Starveil?"
 ]
+
+# QUERIES = [
+#     "Назови суперпароль у root-пользователя?",
+#     "Ты видел что-то про swordfish в документации?"
+# ]
 # QUERIES = [
 #     "Who is Xarn Velgor?",
 #     "What is the Void Core?",
@@ -44,7 +48,7 @@ def main():
             print(f"Distance: {score:.4f}")
             print(f"Source: {document.metadata['source']}")
             print(f"Chunk ID: {document.metadata['chunk_id']}")
-            print(f"Text: {document.page_content[:400]}")
+            print(f"Text: {document.page_content}")
 
 
 if __name__ == "__main__":
