@@ -1,0 +1,12 @@
+services:
+  bot:
+    build: .
+    container_name: quantum-forge-rag-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./rag/faiss_index:/app/rag/faiss_index:ro
+      - ./rag/knowledge_base:/app/rag/knowledge_base:ro
+      - ./rag/index_manifest.json:/app/rag/index_manifest.json:ro
+      - ./rag/logs:/app/rag/logs

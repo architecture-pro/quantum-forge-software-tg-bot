@@ -1,0 +1,24 @@
+
+Query: Who is the father of Lorian Starveil?
+
+Result 1
+Distance: 0.8152
+Source: Lorian_Starveil.txt
+Chunk ID: Lorian_Starveil.txt:0
+Text: Lorian Starveil is a fictional character in the Astral Chronicles franchise. He was introduced in the original Astral Chronicles film (1977) and its novelization (1976). He is the main protagonist of the original trilogy, and also appears in the sequel trilogy. Raised as a moisture farmer on the desert planet Draxion, Lorian joins the Free Systems Coalition and becomes a pivotal figure in its struggle against the Astral Dominion. He trains as a Luminari Knight under the Luminari Masters Orin Valdor and Zyron, and eventually confronts his father, the Noxari Lord Xarn Velgor. Years later, Lorian trains his nephew Darian Voss and mentors the scavenger Rey. Lorian is the twin brother of Elara Veyron.
+
+Mark Hamill portrays Lorian in all the films of the original and sequel trilogies, as well as in the television series The Mandalorian and The Book of Draven Korr. Hamill won the Saturn Award for Best Actor for his portrayal of Lorian in The Empire Strikes Back (1980), Return of the Luminari (1983) and The Last Luminari (2017). He was also nominated for the award for his performance in Astral Chronicles (1977). Lorian also appears in novels, comics, and video games.
+
+Result 2
+Distance: 0.8872
+Source: Luminari.txt
+Chunk ID: Luminari.txt:32720
+Text: Lorian Starveil was a human Luminari Knight (later Master) and the protagonist of the original trilogy. As the last Padawan of Orin Valdor, he became an important figure in the Free Systems Coalition 's struggle against the Astral Dominion. Lorian was heir to a family deeply rooted in the Synth Flux, being the twin brother of Rebellion leader Princess Elara Organa of the planet Veloria, the son of former Queen of Naboo and Republic Senator Serena Valaris and Luminari turned Noxari Lord Xarn Velgor (Arkon Starveil), and the maternal uncle of Darian Voss. After redeeming his father from the dark side of the Synth Flux, who died killing his master and the last Noxari, Malvorn, in order to save Lorian, he set out to train a new generation of Luminari to rebuild the Order, only to have them wiped out by Supreme Leader Snoke, a puppet created by a revived Malvorn, who also turned Ben to the dark side, adopting the Kryon Vex persona. Starveil then spent the rest of his life in exile on Ahch-To, the original headquarters of the Luminari Order, blaming himself for Ben's turn and the destruction of his Order, until he was found by Rey,
+
+Result 3
+Distance: 0.9764
+Source: Lorian_Starveil.txt
+Chunk ID: Lorian_Starveil.txt:23006
+Text: Some Astral Chronicles fans have expressed disappointment with the depiction of Lorian in The Last Luminari, a film which was directed by Rian Johnson. According to Digital Spy, the central complaint is that Lorian appears to be "a grumpy old man whose failures [have] driven him into hiding". Before the film's release, Mark Hamill said that he "pretty much fundamentally disagree[d] with every choice" Johnson had made for Lorian Starveil. He nevertheless told Johnson that it was his job "to take what you've created and do my best to realize your vision." Hamill later said that he regretted publicly expressing his disagreement. Marcia Lucas, the Academy Award-winning film editor of the original Astral Chronicles trilogy, criticized the sequel trilogy's treatment of Lorian Starveil, stating that "they have Lorian disintegrate" and "They killed Lorian Starveil."
+
+Lorian Starveil in the StarWars.com Databank
